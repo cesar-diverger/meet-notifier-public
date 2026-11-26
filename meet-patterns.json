@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "updated": "2026-11-26",
+  "_comentario": "Textos de la pantalla previa de Google Meet. Expresiones regulares (sin distinguir mayúsculas). Si Google cambia una frase, añádela aquí, sube 'version' y haz commit en main: las apps la recogen en unas horas sin reinstalar.",
+  "vacia": ["no hay nadie m[aá]s", "no one else is here", "nadie m[aá]s se ha unido"],
+  "gente": ["est[aá]n? en (la|esta) llamada", "est[aá]n? en (la|esta) reuni[oó]n", "se han? unido", "(is|are) in (the|this) call", "(has|have) joined"],
+  "previa": ["unir(se|me) ahora", "solicitar unirse", "pedir unirse", "todo listo para unirte", "join now", "ask to join", "ready to join"],
+  "sinSesion": ["iniciar sesi[oó]n", "¿c[oó]mo te llamas\\?", "tu nombre", "sign in", "what's your name"],
+  "fin": ["reuni[oó]n ya ha finalizado", "se ha finalizado la reuni[oó]n", "meeting has ended", "call has ended"],
+  "bots": ["notetaker", "note taker", "fathom", "fireflies", "otter", "read\\.ai", "tl;?dv", "grain", "avoma", "sembly", "krisp", "tactiq", "meetgeek", "\\bbot\\b", "asistente"]
+}
