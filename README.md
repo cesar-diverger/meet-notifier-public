@@ -1,25 +1,133 @@
-# Meet Notifier · distribución
+# Meet Notifier · Diverger
 
-Repositorio **público** de distribución de Meet Notifier (Diverger). El código de la app está en un repositorio privado; aquí solo se publica lo que las apps instaladas necesitan descargar sin iniciar sesión:
+Te avisa en cuanto la primera persona entra en tu reunión de Google Meet, con una ventana discreta y un botón para entrar. No depende de las notificaciones del navegador.
 
-- **[`meet-patterns.json`](meet-patterns.json)**: los textos de la pantalla previa de Google Meet. Las apps lo descargan cada 6 horas. Si Google cambia una frase, se edita aquí, se sube `version` y se hace commit. Las apps lo recogen en unas horas, sin reinstalar.
-- **[Releases](../../releases)**: los instaladores de cada versión (`.dmg` para Mac, `.exe` para Windows). Se publican automáticamente desde el repositorio privado al crear una etiqueta de versión.
+Este es el repositorio **público** de distribución. El código de la app está en un repositorio privado; aquí solo está lo que las apps instaladas necesitan descargar sin iniciar sesión:
+
+- **[Releases](../../releases)**: los instaladores de cada versión (`.dmg` para Mac, `.exe` para Windows).
+- **[`meet-patterns.json`](meet-patterns.json)**: los textos de la pantalla previa de Google Meet que la app reconoce (ver [Mantenimiento](#mantenimiento)).
+
+Aquí no hay credenciales ni código.
+
+---
 
 ## Instalar
 
-Descarga la última versión desde [Releases](../../releases/latest):
+Descarga la última versión desde **[Releases](../../releases/latest)**.
 
-- **Mac**: `Meet-Notifier-x.y.z-arm64.dmg` (Apple Silicon: M1, M2, M3…) o `…-x64.dmg` (Intel). Arrastra la app a **Aplicaciones**. Como no está firmada por Apple, la primera vez macOS dirá *"Apple no ha podido verificar…"*:
-  1. Pulsa **OK / Done** (no "Trasladar a la papelera").
-  2. Abre **Ajustes del Sistema → Privacidad y seguridad**, baja hasta **Seguridad** y pulsa **Abrir igualmente** junto a "Meet Notifier". Confirma con tu contraseña o Touch ID.
-  3. Vuelve a abrir la app y pulsa **Abrir**. Solo hay que hacerlo la primera vez.
+### Mac
 
-  Alternativa desde el terminal: `xattr -dr com.apple.quarantine "/Applications/Meet Notifier.app"`
-- **Windows**: `Meet-Notifier-Setup-x.y.z.exe`. Si aparece el aviso de SmartScreen: **Más información → Ejecutar de todas formas**.
+1. Descarga el `.dmg` que corresponda a tu Mac:
+   - `Meet-Notifier-x.y.z-arm64.dmg`: Mac con chip Apple (M1, M2, M3, M4…).
+   - `Meet-Notifier-x.y.z-x64.dmg`: Mac con procesador Intel.
+
+   Para saber cuál tienes:  → **Acerca de este Mac** → "Chip" (Apple) o "Procesador" (Intel).
+2. Abre el `.dmg` y arrastra **Meet Notifier** a **Aplicaciones**.
+3. Ábrela desde Aplicaciones. La primera vez macOS mostrará un aviso (ver [Avisos de macOS](#avisos-de-macos-son-normales)).
+
+### Windows
+
+1. Descarga `Meet-Notifier-Setup-x.y.z.exe` y ejecútalo.
+2. Si aparece **"Windows protegió su PC"** (SmartScreen): **Más información → Ejecutar de todas formas**.
+
+### Primer uso (Mac y Windows)
+
+Se abre un asistente de tres pasos:
+
+1. **Tu cuenta de Google**: se abre una ventana de Chrome para que inicies sesión con tu cuenta de Diverger. Es un perfil de Chrome propio de la app, independiente del tuyo.
+2. **Tu calendario**: se abre el navegador y Google te pide permiso para que *Meet Notifier* pueda **ver los eventos de tus calendarios**. Pulsa **Permitir**.
+3. **Listo**: eliges si se abre al iniciar el ordenador, el sonido y con cuántos minutos de antelación vigila.
+
+Después, la app se queda en la **barra de menús** (Mac, arriba a la derecha) o en la **bandeja del sistema** (Windows, junto al reloj). Desde ahí puedes ver la próxima reunión, pausar los avisos, probar un aviso o abrir la configuración.
+
+> **Requisito:** tener **Google Chrome** instalado. En Windows también sirve Microsoft Edge.
+
+---
+
+## Avisos de macOS (son normales)
+
+La app no está firmada con una cuenta de desarrollador de Apple (de pago). Por eso macOS muestra algunos avisos que con apps de la App Store no salen. **Son esperados y la app es segura**:
+
+### 1. "Apple no ha podido verificar «Meet Notifier»…" (solo la primera vez)
+
+macOS bloquea las apps descargadas de internet que no están verificadas por Apple.
+
+1. Pulsa **OK / Done**. **No** pulses "Trasladar a la papelera".
+2. Abre **Ajustes del Sistema → Privacidad y seguridad**, baja hasta la sección **Seguridad** y pulsa **Abrir igualmente** junto a "Meet Notifier". Confirma con tu contraseña o Touch ID.
+3. Vuelve a abrir la app y, en el aviso, pulsa **Abrir**.
+
+Desde macOS 15 (Sequoia), el truco de clic derecho → Abrir ya no basta: hay que pasar por Ajustes del Sistema.
+
+**Alternativa desde el Terminal** (quita la marca de "descargado de internet"):
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/Meet Notifier.app"
+```
+
+### 2. "Meet Notifier quiere usar información confidencial guardada en «Meet Notifier Safe Storage» en tu llavero"
+
+El permiso de lectura de tu calendario se guarda **cifrado en el llavero de tu Mac**, igual que hacen Chrome, Slack o Teams. "Meet Notifier Safe Storage" es la llave con la que la app cifra ese permiso: es suya y no da acceso a nada más.
+
+- **Al instalar desde cero no sale**: la app crea su propia llave y macOS le deja usarla sin preguntar.
+- **Puede salir al instalar una versión nueva** encima de la anterior. Sin firma de Apple, macOS puede considerar cada versión como un programa distinto.
+
+Si sale: escribe la **contraseña con la que inicias sesión en tu Mac** y pulsa **Permitir siempre / Always Allow**. No volverá a preguntar hasta la siguiente versión.
+
+Si pulsas "Denegar" por error, la app pedirá conectar de nuevo el calendario (Configuración → Calendario → Conectar).
+
+### 3. En la pantalla de permiso de Google: "Consulta por qué no ves enlaces a la Política de Privacidad…"
+
+Es normal en una app **interna** de la empresa: solo pueden usarla cuentas de Diverger y no tiene páginas legales publicadas. El único permiso que pide es **ver los eventos de tus calendarios** (solo lectura).
+
+---
 
 ## Actualizaciones
 
-- **Windows**: automáticas. La versión nueva se descarga en segundo plano y se aplica al reiniciar la app.
-- **Mac**: la app avisa en la barra de menús ("Descargar la versión x.y.z") y abre esta página para descargarla.
+- **Windows**: automáticas. La versión nueva se descarga en segundo plano y se instala al cerrar la app. En la bandeja aparece "Reiniciar para actualizar a la x.y.z" si quieres hacerlo en el momento.
+- **Mac**: la app avisa en la barra de menús con **"Descargar la versión x.y.z…"**, que abre esta página. Descarga el `.dmg` nuevo y arrastra la app a Aplicaciones, sustituyendo la anterior. Puede salir el aviso del llavero ([punto 2](#2-meet-notifier-quiere-usar-información-confidencial-guardada-en-meet-notifier-safe-storage-en-tu-llavero)): pulsa **Permitir siempre**. Tus ajustes se conservan.
 
-Este repositorio no contiene credenciales ni código.
+Sin firma de Apple, macOS no permite que una app se reemplace sola. Si algún día se firma, el Mac pasará a actualizarse automáticamente, como Windows.
+
+---
+
+## Privacidad
+
+- **Todo se queda en tu ordenador.** No hay ningún servidor de Diverger ni de terceros.
+- La app **solo ve lo que ves tú** al abrir el enlace de una reunión: la pantalla previa de Meet ("Ana está en esta llamada"). **Nunca entra en la reunión** ni te hace visible para los demás, y la cámara y el micrófono que usa son falsos.
+- Del calendario solo **lee** tus eventos (título, hora y enlace de Meet), para saber qué vigilar.
+- No accede a transcripciones, grabaciones, correos ni documentos.
+- Para quitarle el acceso al calendario: [myaccount.google.com/connections](https://myaccount.google.com/connections) → *Meet Notifier* → Eliminar acceso.
+
+---
+
+## Problemas frecuentes
+
+| Problema | Solución |
+|---|---|
+| "No se ha encontrado Google Chrome" | Instala Google Chrome (en Windows vale también Edge). |
+| La barra dice "Sesión de Google caducada" | Configuración → Cuenta de Google → **Volver a iniciar sesión**. |
+| La barra dice "Calendario sin conectar" o "No se pudo leer el calendario" | Configuración → Calendario → **Conectar**. |
+| No avisa de una reunión | Comprueba en la barra que no está **en pausa**, que la reunión tiene enlace de Meet en el calendario y que no la has **rechazado**. Los días con evento de "Fuera de la oficina", la app no avisa a propósito. |
+| Avisa cuando solo ha entrado un bot de notas | Añádelo en Configuración → **Bots de notas**. |
+| Quiero probar cómo es el aviso | Barra de menús / bandeja → **Probar aviso**. |
+
+---
+
+## Mantenimiento
+
+*(Para quien mantiene la app.)*
+
+### Textos de Meet
+
+[`meet-patterns.json`](meet-patterns.json) contiene, como expresiones regulares, las frases de la pantalla previa de Meet que la app reconoce ("Aquí no hay nadie más", "… está en esta llamada", etc.) y los nombres de los bots de notas.
+
+**Si Google cambia una frase:**
+1. Añádela al grupo que corresponda (`gente`, `vacia`, `fin`, `sinSesion`, `previa` o `bots`).
+2. Sube el número de `version`.
+3. Haz commit en `main`.
+
+Las apps instaladas lo descargan cada 6 horas, lo validan y empiezan a usarlo **sin reinstalar nada**. Si el archivo tiene un error (JSON roto o una expresión mal escrita), las apps lo descartan y siguen con los textos anteriores.
+
+### Versiones
+
+Las *Releases* se publican automáticamente desde el repositorio privado al crear una etiqueta `vX.Y.Z`. El proceso está documentado allí, en `app/README.md`.
