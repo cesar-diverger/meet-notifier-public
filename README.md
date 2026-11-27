@@ -9,7 +9,12 @@ Repositorio **público** de distribución de Meet Notifier (Diverger). El códig
 
 Descarga la última versión desde [Releases](../../releases/latest):
 
-- **Mac**: `Meet-Notifier-x.y.z-arm64.dmg` (Apple Silicon: M1, M2, M3…) o `…-x64.dmg` (Intel). Arrastra la app a Aplicaciones. Como no está firmada por Apple, la primera vez tienes que abrirla así: clic derecho → **Abrir** → **Abrir**. Si macOS no da la opción, ve a **Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente**.
+- **Mac**: `Meet-Notifier-x.y.z-arm64.dmg` (Apple Silicon: M1, M2, M3…) o `…-x64.dmg` (Intel). Arrastra la app a **Aplicaciones**. Como no está firmada por Apple, la primera vez macOS dirá *"Apple no ha podido verificar…"*:
+  1. Pulsa **OK / Done** (no "Trasladar a la papelera").
+  2. Abre **Ajustes del Sistema → Privacidad y seguridad**, baja hasta **Seguridad** y pulsa **Abrir igualmente** junto a "Meet Notifier". Confirma con tu contraseña o Touch ID.
+  3. Vuelve a abrir la app y pulsa **Abrir**. Solo hay que hacerlo la primera vez.
+
+  Alternativa desde el terminal: `xattr -dr com.apple.quarantine "/Applications/Meet Notifier.app"`
 - **Windows**: `Meet-Notifier-Setup-x.y.z.exe`. Si aparece el aviso de SmartScreen: **Más información → Ejecutar de todas formas**.
 
 ## Actualizaciones
