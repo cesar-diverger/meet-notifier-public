@@ -46,7 +46,7 @@ Después, la app se queda en la **barra de menús** (Mac, arriba a la derecha) o
 
 ## Avisos de macOS (son normales)
 
-La app no está firmada con una cuenta de desarrollador de Apple (de pago). Por eso macOS muestra algunos avisos que con apps de la App Store no salen. **Son esperados y la app es segura**:
+La app no está firmada con una cuenta de desarrollador de Apple (de pago), y además usa Google Chrome por debajo. Por eso macOS muestra algunos avisos que con apps de la App Store no salen. **Son esperados**. Abajo tienes cada uno y, al final, un [resumen de qué pulsar](#resumen).
 
 ### 1. "Apple no ha podido verificar «Meet Notifier»…" (solo la primera vez)
 
@@ -78,6 +78,36 @@ Si pulsas "Denegar" por error, la app pedirá conectar de nuevo el calendario (C
 ### 3. En la pantalla de permiso de Google: "Consulta por qué no ves enlaces a la Política de Privacidad…"
 
 Es normal en una app **interna** de la empresa: solo pueden usarla cuentas de Diverger y no tiene páginas legales publicadas. El único permiso que pide es **ver los eventos de tus calendarios** (solo lectura).
+
+### 4. "¿Permitir que «…» busque dispositivos en redes locales?"
+
+Pulsa **No permitir**. La app no necesita la red local: solo se comunica con Google por internet.
+
+Si el aviso dice **"Electron"** en vez de "Meet Notifier", viene de una copia de desarrollo de la app, no de la instalada. Ciérrala.
+
+### 5. "Se ha impedido que «Meet Notifier» modifique apps en tu Mac"
+
+No tienes que hacer nada. La app abre Google Chrome sin ventana para leer la pantalla previa de Meet. Si Chrome intenta actualizarse mientras tanto, macOS se lo atribuye a Meet Notifier y lo bloquea. Chrome se actualizará cuando lo abras tú normalmente.
+
+No le concedas el permiso de "Gestión de apps": la app no lo necesita. Desde la versión 0.4.1 este aviso ya no debería aparecer.
+
+### 6. Acceso al micrófono o a la cámara: depende de qué app lo pida
+
+- **"Meet Notifier"** (o "Electron") → **No permitir**. La app nunca usa el micrófono ni la cámara: lee la pantalla previa de Meet con dispositivos falsos y nunca entra en la reunión. El sonido del aviso es solo de salida.
+- **"Google Chrome"** → **Permitir**. macOS guarda este permiso por aplicación: si se lo deniegas a Chrome, tampoco podrás hablar en tus reuniones normales de Meet en Chrome. Normalmente ya lo tendrás concedido y no saldrá.
+
+Si te equivocas, se cambia en **Ajustes del Sistema → Privacidad y seguridad → Micrófono** (o **Cámara**, o **Red local**).
+
+### Resumen
+
+| Aviso | Qué pulsar |
+|---|---|
+| "Apple no ha podido verificar…" | **OK**, y luego Ajustes → Privacidad y seguridad → **Abrir igualmente** |
+| Llavero "Meet Notifier Safe Storage" | Tu contraseña del Mac → **Permitir siempre** |
+| Buscar dispositivos en la red local | **No permitir** |
+| "Se ha impedido que modifique apps" | Nada (ignorar) |
+| Micrófono / cámara para "Meet Notifier" | **No permitir** |
+| Micrófono / cámara para "Google Chrome" | **Permitir** |
 
 ---
 
