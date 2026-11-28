@@ -18,16 +18,20 @@ Descarga la última versión desde **[Releases](../../releases/latest)**.
 ### Mac
 
 1. Descarga el `.dmg` que corresponda a tu Mac:
-   - `Meet-Notifier-x.y.z-arm64.dmg`: Mac con chip Apple (M1, M2, M3, M4…).
-   - `Meet-Notifier-x.y.z-x64.dmg`: Mac con procesador Intel.
+   - **`…-Mac-Apple-chip-M1-M2-M3-M4.dmg`**: Mac con chip de Apple (M1, M2, M3, M4…). Son casi todos los Mac desde finales de 2020.
+   - **`…-Mac-Intel.dmg`**: Mac con procesador Intel (más antiguos).
 
-   Para saber cuál tienes:  → **Acerca de este Mac** → "Chip" (Apple) o "Procesador" (Intel).
+   Para saber cuál tienes:  → **Acerca de este Mac**. Si pone **"Chip: Apple M…"**, es Apple. Si pone **"Procesador: … Intel …"**, es Intel.
+
+   *(En las versiones 0.4.0 y 0.4.1 los archivos se llaman `…-arm64.dmg` (chip de Apple) y `…-x64.dmg` (Intel).)*
+
+   Los `.zip` de la página son para las actualizaciones automáticas: no hace falta descargarlos.
 2. Abre el `.dmg` y arrastra **Meet Notifier** a **Aplicaciones**.
 3. Ábrela desde Aplicaciones. La primera vez macOS mostrará un aviso (ver [Avisos de macOS](#avisos-de-macos-son-normales)).
 
 ### Windows
 
-1. Descarga `Meet-Notifier-Setup-x.y.z.exe` y ejecútalo.
+1. Descarga **`Meet-Notifier-x.y.z-Windows.exe`** y ejecútalo. *(En versiones anteriores a la 0.4.2: `Meet-Notifier-Setup-x.y.z.exe`.)*
 2. Si aparece **"Windows protegió su PC"** (SmartScreen): **Más información → Ejecutar de todas formas**.
 
 ### Primer uso (Mac y Windows)
