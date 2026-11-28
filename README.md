@@ -18,7 +18,7 @@ Descarga la última versión desde **[Releases](../../releases/latest)**.
 ### Mac
 
 1. Descarga el `.dmg` que corresponda a tu Mac:
-   - **`…-Mac-Apple-chip-M1-M2-M3-M4.dmg`**: Mac con chip de Apple (M1, M2, M3, M4…). Son casi todos los Mac desde finales de 2020.
+   - **`…-Mac-Apple-Silicon.dmg`**: Mac con chip de Apple (cualquier chip M: M1, M2, M3…). Son casi todos los Mac desde finales de 2020.
    - **`…-Mac-Intel.dmg`**: Mac con procesador Intel (más antiguos).
 
    Para saber cuál tienes:  → **Acerca de este Mac**. Si pone **"Chip: Apple M…"**, es Apple. Si pone **"Procesador: … Intel …"**, es Intel.
