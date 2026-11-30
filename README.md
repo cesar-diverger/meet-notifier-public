@@ -58,7 +58,9 @@ macOS bloquea las apps descargadas de internet que no están verificadas por App
 
 1. Pulsa **OK / Done**. **No** pulses "Trasladar a la papelera".
 2. Abre **Ajustes del Sistema → Privacidad y seguridad**, baja hasta la sección **Seguridad** y pulsa **Abrir igualmente** junto a "Meet Notifier". Confirma con tu contraseña o Touch ID.
-3. Vuelve a abrir la app y, en el aviso, pulsa **Abrir**.
+3. macOS pregunta *"¿Abrir «Meet Notifier»?"* con tres botones: pulsa **Abrir igualmente** (el del medio) y confirma con tu contraseña o Touch ID.
+
+Hay que hacerlo la primera vez **y después de cada actualización**: macOS trata cada versión descargada como una app nueva sin verificar.
 
 Desde macOS 15 (Sequoia), el truco de clic derecho → Abrir ya no basta: hay que pasar por Ajustes del Sistema.
 
