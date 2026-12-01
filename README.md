@@ -95,11 +95,11 @@ Si el aviso dice **"Electron"** en vez de "Meet Notifier", viene de una copia de
 
 No tienes que hacer nada. La app abre Google Chrome sin ventana para leer la pantalla previa de Meet. Si Chrome intenta actualizarse mientras tanto, macOS se lo atribuye a Meet Notifier y lo bloquea. Chrome se actualizará cuando lo abras tú normalmente.
 
-No le concedas el permiso de "Gestión de apps": la app no lo necesita. Desde la versión 0.4.1 este aviso ya no debería aparecer.
+No le concedas el permiso de "Gestión de apps": la app no lo necesita. Es el actualizador de Google Chrome, que se pone en marcha cuando la app abre Chrome por debajo; puede seguir apareciendo de vez en cuando y es inofensivo.
 
 ### 6. Acceso al micrófono o a la cámara: depende de qué app lo pida
 
-- **"Meet Notifier"** (o "Electron") → **No permitir**. La app nunca usa el micrófono ni la cámara: lee la pantalla previa de Meet con dispositivos falsos y nunca entra en la reunión. El sonido del aviso es solo de salida.
+- **"Meet Notifier"** (o "Electron") → **No permitir**. Desde la 0.4.4 el propio aviso lo dice: *"Meet Notifier no usa el micrófono. Puedes denegar este permiso."* La app nunca usa el micrófono ni la cámara: lee la pantalla previa de Meet con dispositivos falsos y nunca entra en la reunión. El sonido del aviso es solo de salida.
 - **"Google Chrome"** → **Permitir**. macOS guarda este permiso por aplicación: si se lo deniegas a Chrome, tampoco podrás hablar en tus reuniones normales de Meet en Chrome. Normalmente ya lo tendrás concedido y no saldrá.
 
 Si te equivocas, se cambia en **Ajustes del Sistema → Privacidad y seguridad → Micrófono** (o **Cámara**, o **Red local**).
