@@ -38,7 +38,7 @@ Descarga la última versión desde **[Releases](../../releases/latest)**.
 
 Se abre un asistente de tres pasos:
 
-1. **Tu cuenta de Google**: se abre una ventana de Chrome para que inicies sesión con tu cuenta de Diverger. Es un perfil de Chrome propio de la app, independiente del tuyo.
+1. **Tu cuenta de Google**: se abre una ventana de Chrome para que inicies sesión con tu cuenta de **Diverger** (no una personal: con un Gmail personal, Meet no muestra quién está en las reuniones de la empresa). Es un perfil de Chrome propio de la app, independiente del tuyo.
 2. **Tu calendario**: se abre el navegador y Google te pide permiso para que *Meet Notifier* pueda **ver los eventos de tus calendarios** y tu **nombre y correo** (para no avisarte cuando el que entra en la reunión eres tú). Pulsa **Permitir**.
 3. **Listo**: eliges si se abre al iniciar el ordenador, el sonido y con cuántos minutos de antelación vigila.
 
@@ -144,6 +144,7 @@ Sin firma de Apple, macOS no permite que una app se reemplace sola. Si algún d�
 | La barra dice "Sesión de Google caducada" | Configuración → Cuenta de Google → **Volver a iniciar sesión**. |
 | La barra dice "Calendario sin conectar" o "No se pudo leer el calendario" | Configuración → Calendario → **Conectar**. |
 | No avisa de una reunión | Comprueba en la barra que no está **en pausa**, que la reunión tiene enlace de Meet en el calendario y que no la has **rechazado**. Los días con evento de "Fuera de la oficina", la app no avisa a propósito. |
+| No avisa nunca, o Configuración dice que la cuenta no coincide | La sesión de Google de la app tiene que ser de la **misma cuenta que el calendario**. Configuración → Cuenta de Google → **Volver a iniciar sesión** y entra con tu cuenta de Diverger. |
 | Avisa cuando solo ha entrado un bot de notas | Añádelo en Configuración → **Bots de notas**. |
 | Quiero probar cómo es el aviso | Barra de menús / bandeja → **Probar aviso**. |
 | Me avisa de que "ya hay gente" cuando el que ha entrado soy yo | Revisa en Configuración → **Tu nombre en Meet** que el nombre coincide con el que aparece en Meet. Si está vacío (versiones anteriores a la 0.4.3), escríbelo o desconecta y vuelve a conectar el calendario. |
