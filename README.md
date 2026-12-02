@@ -141,6 +141,7 @@ Sin firma de Apple, macOS no permite que una app se reemplace sola. Si algún d�
 | Problema | Solución |
 |---|---|
 | "No se ha encontrado Google Chrome" | Instala Google Chrome (en Windows vale también Edge). |
+| "Sin sesión" en Configuración y no aparece la ventana de Chrome al pulsar Volver a iniciar sesión | Lee el mensaje que aparece debajo. Si dice "Esperando…", la ventana está abierta: búscala en el Dock o la barra de tareas. Si no lo resuelves, pulsa **Copiar diagnóstico** (al final de Configuración, desde la 0.4.5) y envíalo a soporte. |
 | La barra dice "Sesión de Google caducada" | Configuración → Cuenta de Google → **Volver a iniciar sesión**. |
 | La barra dice "Calendario sin conectar" o "No se pudo leer el calendario" | Configuración → Calendario → **Conectar**. |
 | No avisa de una reunión | Comprueba en la barra que no está **en pausa**, que la reunión tiene enlace de Meet en el calendario y que no la has **rechazado**. Los días con evento de "Fuera de la oficina", la app no avisa a propósito. |
