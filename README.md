@@ -40,7 +40,9 @@ Se abre un asistente de tres pasos:
 
 1. **Tu cuenta de Google**: se abre una ventana de Chrome para que inicies sesión con tu cuenta de **Diverger** (no una personal: con un Gmail personal, Meet no muestra quién está en las reuniones de la empresa). Es un perfil de Chrome propio de la app, independiente del tuyo.
 2. **Tu calendario**: se abre el navegador y Google te pide permiso para que *Meet Notifier* pueda **ver los eventos de tus calendarios** y tu **nombre y correo** (para no avisarte cuando el que entra en la reunión eres tú). Pulsa **Permitir**.
-3. **Listo**: eliges si se abre al iniciar el ordenador, el sonido y con cuántos minutos de antelación vigila.
+3. **Listo**: eliges si se abre al iniciar el ordenador, el sonido, con cuántos minutos de antelación vigila y si quieres un **aviso previo** ("Tienes una reunión en N minutos", desactivado por defecto).
+
+Por si compartes pantalla, los avisos no muestran el nombre de la reunión: aparece solo si pulsas **Ver nombre de la reunión**.
 
 Después, la app se queda en la **barra de menús** (Mac, arriba a la derecha) o en la **bandeja del sistema** (Windows, junto al reloj). Desde ahí puedes ver la próxima reunión, pausar los avisos, probar un aviso o abrir la configuración.
 
