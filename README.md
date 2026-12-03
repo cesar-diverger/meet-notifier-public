@@ -95,7 +95,7 @@ Si el aviso dice **"Electron"** en vez de "Meet Notifier", viene de una copia de
 
 ### 5. "Se ha impedido que «Meet Notifier» modifique apps en tu Mac"
 
-No tienes que hacer nada. La app abre Google Chrome sin ventana para leer la pantalla previa de Meet. Si Chrome intenta actualizarse mientras tanto, macOS se lo atribuye a Meet Notifier y lo bloquea. Chrome se actualizará cuando lo abras tú normalmente.
+Suele salir **en la primera reunión después de instalar o actualizar**, cuando la app abre Chrome por primera vez. No tienes que hacer nada: ciérrala. La app abre Google Chrome sin ventana para leer la pantalla previa de Meet. Si Chrome intenta actualizarse mientras tanto, macOS se lo atribuye a Meet Notifier y lo bloquea. Chrome se actualizará cuando lo abras tú normalmente.
 
 No le concedas el permiso de "Gestión de apps": la app no lo necesita. Es el actualizador de Google Chrome, que se pone en marcha cuando la app abre Chrome por debajo; puede seguir apareciendo de vez en cuando y es inofensivo.
 
@@ -113,7 +113,7 @@ Si te equivocas, se cambia en **Ajustes del Sistema → Privacidad y seguridad �
 | "Apple no ha podido verificar…" | **OK**, y luego Ajustes → Privacidad y seguridad → **Abrir igualmente** |
 | Llavero "Meet Notifier Safe Storage" | Tu contraseña del Mac → **Permitir siempre** |
 | Buscar dispositivos en la red local | **No permitir** |
-| "Se ha impedido que modifique apps" | Nada (ignorar) |
+| "Se ha impedido que modifique apps" (sobre todo en la primera reunión tras instalar o actualizar) | Nada: ciérrala |
 | Micrófono / cámara para "Meet Notifier" | **No permitir** |
 | Micrófono / cámara para "Google Chrome" | **Permitir** |
 
